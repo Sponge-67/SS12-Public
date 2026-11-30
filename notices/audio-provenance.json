@@ -1,0 +1,22 @@
+{
+  "version": "0.14.0",
+  "provenance": "Original game sounds supplied by user in SS12/audio. Copied byte-for-byte. User did not supply further license metadata; no license ownership is inferred.",
+  "files": [
+    {
+      "source": "../audio/Resources_Audio_Announcements_welcome.ogg",
+      "file": "app/src/main/assets/audio/welcome.ogg",
+      "bytes": 30253,
+      "sha256": "f57bbae2c91a22dea0cb2cad88fc992012c347fa3ec35cc0be6f268204e5596f",
+      "durationSeconds": 3.633401,
+      "format": "Ogg Vorbis, stereo 44100 Hz"
+    },
+    {
+      "source": "../audio/spookyspace1.ogg",
+      "file": "app/src/main/assets/audio/spookyspace1.ogg",
+      "bytes": 1141265,
+      "sha256": "113bbc9f4bfcb23661e80e51f75bb7785916f8c66b33d85c2dfe2ddeeced450e",
+      "durationSeconds": 100.640408,
+      "format": "Ogg Vorbis, stereo 44100 Hz"
+    }
+  ]
+}

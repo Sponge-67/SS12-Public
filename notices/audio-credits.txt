@@ -1,0 +1,272 @@
+SS12 original audio source credits
+The OGG files below are byte-exact supplied recordings. Browser PCM is a mono22,050Hz derivative; no newly synthesized cue is active. Notices are copied verbatim where supplied; absent file-specific notices do not imply public-domain status.
+
+smash — ../audio/smash.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+egloves — ../audio/egloves.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+slash — ../audio/slash.ogg
+- files: ["slash.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation"
+  source: "https://github.com/tgstation/tgstation/blob/5d264fbea0124e5af511af3fed24203e196d108b/sound/weapons/slash.ogg"
+
+
+genhit1 — ../audio/genhit1.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+genhit2 — ../audio/genhit2.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+genhit3 — ../audio/genhit3.ogg
+- files: ["genhit3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation."
+  source: "https://github.com/tgstation/tgstation/blob/a7f525bce9a359ab5282fc754078cd4b5678a006/sound/weapons/genhit3.ogg"
+
+
+beep — ../audio/beep.ogg
+- files: ["beep.ogg"]
+  license: "CC0-1.0"
+  copyright: "Created by dotY21."
+  source: "https://freesound.org/people/dotY21/sounds/330726/"
+
+
+click — ../audio/click.ogg
+- files:
+  - click.ogg
+  license: "CC0-1.0"
+  copyright: "Made by el_boss, edited by mirrorcult"
+  source: "https://freesound.org/people/el_boss/sounds/677861/"
+
+
+punchmiss — ../audio/punchmiss.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+asteroid1 — ../audio/Audio-Original/Effects/Footsteps/asteroid1.ogg
+- files:
+  - asteroid1.ogg
+  - asteroid2.ogg
+  - asteroid3.ogg
+  - asteroid4.ogg
+  - asteroid5.ogg
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation"
+  source: "https://github.com/tgstation/tgstation/commit/208edbc1b216c4bc2150eab59e864bc69398ba5b"
+
+
+asteroid2 — ../audio/Audio-Original/Effects/Footsteps/asteroid2.ogg
+- files:
+  - asteroid1.ogg
+  - asteroid2.ogg
+  - asteroid3.ogg
+  - asteroid4.ogg
+  - asteroid5.ogg
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation"
+  source: "https://github.com/tgstation/tgstation/commit/208edbc1b216c4bc2150eab59e864bc69398ba5b"
+
+
+asteroid3 — ../audio/Audio-Original/Effects/Footsteps/asteroid3.ogg
+- files:
+  - asteroid1.ogg
+  - asteroid2.ogg
+  - asteroid3.ogg
+  - asteroid4.ogg
+  - asteroid5.ogg
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation"
+  source: "https://github.com/tgstation/tgstation/commit/208edbc1b216c4bc2150eab59e864bc69398ba5b"
+
+
+asteroid4 — ../audio/Audio-Original/Effects/Footsteps/asteroid4.ogg
+- files:
+  - asteroid1.ogg
+  - asteroid2.ogg
+  - asteroid3.ogg
+  - asteroid4.ogg
+  - asteroid5.ogg
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation"
+  source: "https://github.com/tgstation/tgstation/commit/208edbc1b216c4bc2150eab59e864bc69398ba5b"
+
+
+asteroid5 — ../audio/Audio-Original/Effects/Footsteps/asteroid5.ogg
+- files:
+  - asteroid1.ogg
+  - asteroid2.ogg
+  - asteroid3.ogg
+  - asteroid4.ogg
+  - asteroid5.ogg
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from tgstation"
+  source: "https://github.com/tgstation/tgstation/commit/208edbc1b216c4bc2150eab59e864bc69398ba5b"
+
+
+rustle1 — ../audio/Audio-Original/Effects/rustle1.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+rustle2 — ../audio/Audio-Original/Effects/rustle2.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+rustle3 — ../audio/Audio-Original/Effects/rustle3.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+rustle4 — ../audio/Audio-Original/Effects/rustle4.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+bodyfall1 — ../audio/Audio-Original/Effects/bodyfall1.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+woosh — ../audio/Audio-Original/Misc/woosh.ogg
+- files: ["woosh.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from SciFiSounds via freesound.org, edit by august-sun(GitHub)/augustsun(Discord)"
+  source: "https://freesound.org/people/SciFiSounds/sounds/529925/"
+
+
+punch1 — ../audio/Audio-Original/Weapons/punch1.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+sparks1 — ../audio/Audio-Original/Effects/sparks1.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+bubbles — ../audio/Audio-Original/Effects/Chemistry/bubbles.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+hypospray — ../audio/Audio-Original/Items/hypospray.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+custom_deny — ../audio/Audio-Original/Machines/custom_deny.ogg
+- files: ["custom_deny.ogg"]
+  license: "CC-BY-NC-4.0"
+  copyright: "From eris/bay at commit 35bbad6764b14e15c03a816e3e89aa1751660ba9"
+  source: "https://github.com/discordia-space/CEV-Eris/commit/35bbad6764b14e15c03a816e3e89aa1751660ba9"
+
+
+cat_meow — ../audio/Audio-Original/Animals/cat_meow.ogg
+- files: ["cat_meow.ogg"]
+  license: "CC-BY-3.0"
+  copyright: "Modified from 'Meow 4.wav' by freesound user 'TRNGLE. The original audio was trimmed, split to mono, and converted from WAV to OGG format"
+  source: "https://freesound.org/people/TRNGLE/sounds/368006/"
+
+
+cat_meow2 — ../audio/Audio-Original/Animals/cat_meow2.ogg
+- files: ["cat_meow2.ogg"]
+  license: "CC-BY-3.0"
+  copyright: "Created by freesound user 'TRNGLE. The original audio split to mono, and converted from WAV to OGG format"
+  source: "https://freesound.org/people/TRNGLE/sounds/362652/"
+
+
+space_dragon_breath — ../audio/Audio-Original/Animals/space_dragon_breath.ogg
+- files: ["space_dragon_breath.ogg"]
+  license: "CC0-1.0"
+  copyright: "Modified from 'Dragon Roar' by freesound user 'frasbr'. The original audio was trimmed and converted to OGG."
+  source: "https://freesound.org/people/frasbr/sounds/145729/"
+
+
+win — ../audio/Audio-Original/Effects/Arcade/win.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+gameover — ../audio/Audio-Original/Effects/Arcade/gameover.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+bikehorn — ../audio/Audio-Original/Items/bikehorn.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+brokenbikehorn — ../audio/Audio-Original/Items/brokenbikehorn.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+dog_bark1 — ../audio/Audio-Original/Voice/Vulpkanin/dog_bark1.ogg
+- files: ["dog_bark1.ogg"]
+  license: "CC0-1.0"
+  copyright: "Original sound by https://freesound.org/people/abhisheky948/sounds/625497/"
+  source: "https://freesound.org/people/abhisheky948/sounds/625497/"
+
+
+dog_bark2 — ../audio/Audio-Original/Voice/Vulpkanin/dog_bark2.ogg
+- files: ["dog_bark2.ogg"]
+  license: "CC0-1.0"
+  copyright: "Original sound by https://freesound.org/people/michael_grinnell/sounds/464400/"
+  source: "https://freesound.org/people/michael_grinnell/sounds/464400/"
+
+
+beepboop — ../audio/Audio-Original/Effects/Diseases/beepboop.ogg
+- files: [beepboop.ogg]
+  license: CC0-1.0
+  copyright: '"beep boop.mp3" by Fidjo20 of Freesound.org'
+  source: https://freesound.org/people/Fidjo20/sounds/503526/
+
+
+high_tech_confirm — ../audio/Audio-Original/Machines/high_tech_confirm.ogg
+No file-specific entry in supplied local attribution files; no rights inferred.
+
+mechmove03 — ../audio/Audio-Original/Mecha/mechmove03.ogg
+- files: ["mechmove03.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Taken from TG station."
+  source: "https://github.com/tgstation/tgstation/commit/d4f678a1772007ff8d7eddd21cf7218c8e07bfc0"
+
+
+mecha_hydraulic — ../audio/Audio-Original/Mecha/sound_mecha_hydraulic.ogg
+- files: ["sound_mecha_hydraulic.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Taken from TG station."
+  source: "https://github.com/tgstation/tgstation/commit/5cfc65fe3e4dcd196d6a90372e49a377ee3cb83b"
+
+
+scanning — ../audio/Audio-Original/Machines/scanning.ogg
+- files: ["scanning.ogg"]
+  license: "CC0-1.0"
+  copyright: "Samuel Gremaud on freesound.org"
+  source: "https://freesound.org/people/SamuelGremaud/sounds/455375/"
+
+
+mouse_squeak — ../audio/Audio-Original/Animals/mouse_squeak.ogg
+- files: ["mouse_squeak.ogg"]
+  license: "CC0-1.0"
+  copyright: "Modified from 'Cartoon - Bat / Mouse Squeak' by freesound user 'Breviceps'. The original audio was converted from WAV to OGG format"
+  source: "https://freesound.org/people/Breviceps/sounds/445958/"
+
+
+monkey1 — ../audio/Audio-Original/Effects/Diseases/monkey1.ogg
+- files: [monkey1.ogg]
+  license: CC-BY-NC-4.0
+  copyright: '"Howler Monkey - Single, Close, Costa Rica" by TRAVELcandies of Freesound.org'
+  source: https://freesound.org/people/TRAVELcandies/sounds/423396/
+
+
+monkey2 — ../audio/Audio-Original/Effects/Diseases/monkey2.ogg
+- files: [monkey2.ogg]
+  license: CC0-1.0
+  copyright: '"Monkey screaming.wav" by Archeos of Freesound.org'
+  source: https://freesound.org/people/Archeos/sounds/325549/
+
+
+cat_hiss — ../audio/Audio-Original/Animals/cat_hiss.ogg
+- files: ["cat_hiss.ogg"]
+  license: "CC0-1.0"
+  copyright: "Modified from 'Meow 4.wav' by freesound user 'TRNGLE'. The original audio was trimmed, split to mono, and converted from WAV to OGG format"
+  source: "https://freesound.org/people/Zabuhailo/sounds/146963/"
+
+
+absconditus — ../audio/Audio-Original/Lobby/absconditus.ogg
+- files: ["absconditus.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Absconditus by ZhayTee. Converted from MP3 to OGG."
+  source: "https://bandcamp.zhaytee.net/track/absconditus"
+
+
+atomicamnesiammx — ../audio/Audio-Original/Lobby/atomicamnesiammx.ogg
+- files: ["atomicamnesiammx.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Atomic Amnesia MMX by Philip Dyer. Converted from MP3 to OGG."
+  source: "https://soundcloud.com/3kliksphilip/atomic-amnesia-mmx-1"
+
+
+Pun-Pun short deployment derivatives (C030)
+Only punpun_short1.ogg and punpun_short2.ogg are edited excerpts; the original source OGGs above remain byte-exact. The source notices and license restrictions also apply to these derivatives.
+punpun_short1 — ../audio/Audio-Original/Effects/Diseases/monkey1.ogg; source SHA-256 721c99a9bb10bb530ed607b97ec130f66c0dce8f35d5f26dc588d1e1da74c8be; {"startSeconds":0,"durationSeconds":0.72,"fadeInSeconds":0.012,"fadeOutSeconds":0.065}
+punpun_short2 — ../audio/Audio-Original/Effects/Diseases/monkey2.ogg; source SHA-256 cb94845d953ddec118c3ae0c866fb8a29fa2dc9046709a0d65c77b42287492a3; {"startSeconds":0.05,"durationSeconds":0.72,"fadeInSeconds":0.012,"fadeOutSeconds":0.065}
