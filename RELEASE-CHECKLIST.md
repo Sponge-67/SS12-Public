@@ -1,10 +1,23 @@
-# Before Play submission — owner / CODEX review
+# SS12 public release checklist
 
-- Confirm publisher, contact address, applicable target audience, actual release date and stated support data practices; update privacy.html if needed. Policy is scoped to AI-only version 0.32.0. No working account backend is represented.
-- Add a visible Privacy Policy link or in-app text (e.g. Settings → Privacy policy) to the actual Android app, pointing to the deployed privacy.html. Provide support/credits links as appropriate. If changing the build, regenerate and validate the signed AAB. Do not change the package identity.
-- Check the actual merged release manifest, dependencies and runtime network traffic. Source includes INTERNET permission, a WebView with network access, dormant online-client code, and an optional remembered-email form. Confirm all online entry points are unavailable, no remote account provider is configured, and no analytics, advertising, crash reporting or other data transmission is active. Disable unneeded login/registration fields for this release where practical. If any data is transmitted, revise privacy policy and Play Data safety declarations accordingly. Do not claim an independent runtime audit based on the source archive.
-- Verify or replace all assets with unclear redistribution rights. The supplied original credits include noncommercial licenses (CC-BY-NC-4.0 and CC-BY-NC-SA-3.0) and many unknown file-specific licenses. Free distribution does not automatically establish noncommercial use. Check music, sound effects, derived clips, art, names, branding and source permissions; retain full attribution and comply with share-alike and other applicable terms. Website credits alone are not a license clearance. Ensure the included notices are also accessible in the app as required by the licenses.
-- Confirm screenshots and wordmark are approved for public display. Website includes no audio binaries, game code, fonts or card art files beyond images embedded in screenshots.
-- Test guest start, offline AI play and Android Clear storage. Verify the privacy link, support email, all hosted pages and HTTPS. Do not claim the site is published until GitHub Pages succeeds.
-- Do not publish an account deletion URL unless online accounts actually exist or Play requests a relevant URL; current local deletion instructions are in privacy.html and support.html.
-- Google Play policy reference: https://support.google.com/googleplay/android-developer/answer/10144311
+Use this checklist for the 0.35.0 Android alpha and revisit it whenever a build or service changes.
+
+## Compare the public pages with the build
+
+- Confirm the version, supported devices, publisher, monitored support address, test audience and which builds allow Google Sign-In, LAN, internet matches and Play Games.
+- Check account creation, refresh and sign-out. Review guest status requests, Google SDK activity, Cloudflare routing, operator logs, backups and retention against the actual release configuration.
+- Verify that private rooms and forfeits grant no progression. Check public rewards, available Credit purchases, synchronized inventory and equipment. Keep preview-only packs, disabled NanoCoins and unavailable real-money billing clearly labeled.
+- Compare the signed app’s manifest, dependencies and observed network behavior with the policy and Google Play Data safety answers. A source review cannot verify production network traffic.
+- Verify artwork, attribution and redistribution rights, including assets with noncommercial, share-alike or unresolved licenses. Check the original notices before publishing additional content.
+
+## Check the player’s deletion options
+
+- Follow **Play a player → Online → Account → Delete online account** on a test account, check cancellation and confirm that permanent deletion removes the active account and associated records.
+- Verify that the public deletion URL works without an app installation or website login. Check the email link, visible fallback address and ownership-verification process. Confirm that support handles requests from former testers.
+- Check backup expiry and the process for reconciling deletions after restoration. Keep instructions for clearing device copies and managing Google data separate.
+
+## Check the published site
+
+- Test navigation, keyboard access, mobile layout, screenshots, notices and all links under the repository’s existing Pages path. Check the staged file list for private information before publishing.
+- Verify GitHub Pages deployment and HTTPS responses for all listed URLs before using them in Play Console. Confirm the privacy, support and credits links open from the game. Verify account deletion is reachable from privacy and support.
+- Review [Google Play’s account deletion guidance](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en) and [User Data policy](https://support.google.com/googleplay/android-developer/answer/10144311) for the release.

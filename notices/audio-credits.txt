@@ -270,3 +270,32 @@ Pun-Pun short deployment derivatives (C030)
 Only punpun_short1.ogg and punpun_short2.ogg are edited excerpts; the original source OGGs above remain byte-exact. The source notices and license restrictions also apply to these derivatives.
 punpun_short1 — ../audio/Audio-Original/Effects/Diseases/monkey1.ogg; source SHA-256 721c99a9bb10bb530ed607b97ec130f66c0dce8f35d5f26dc588d1e1da74c8be; {"startSeconds":0,"durationSeconds":0.72,"fadeInSeconds":0.012,"fadeOutSeconds":0.065}
 punpun_short2 — ../audio/Audio-Original/Effects/Diseases/monkey2.ogg; source SHA-256 cb94845d953ddec118c3ae0c866fb8a29fa2dc9046709a0d65c77b42287492a3; {"startSeconds":0.05,"durationSeconds":0.72,"fadeInSeconds":0.012,"fadeOutSeconds":0.065}
+
+SS12 0.35.0 build 292 · unmodified ability sounds from the supplied Audio-Original collection
+
+Items/Toys/bee.ogg · SHA-256 ab40b411b32552cf7b197b0a1659223e9771b94dc2d79c8e4d8a7f33d3b7a301
+No file-specific notice supplied. No rights inferred.
+
+Effects/plant_rustle.ogg · SHA-256 801d60f2a2e4568f36acd200e3246aa8612dca613ce9dc0a4e90a5396c3ec6a4
+No file-specific notice supplied. No rights inferred.
+
+Magic/staff_healing.ogg · SHA-256 0e008ab3609d4a96ab5d3863cfd30c17152957ece7f18865a0bfcec45fd30be4
+- files: [ "staff_animation.ogg", "staff_change.ogg", "staff_chaos.ogg", "staff_door.ogg", "staff_healing.ogg" ]
+  license: "CC-BY-SA-3.0"
+  copyright: "https://github.com/tgstation/tgstation/commit/906fb0682bab6a0975b45036001c54f021f58ae7"
+  source: "https://github.com/tgstation/tgstation/commit/906fb0682bab6a0975b45036001c54f021f58ae7"
+
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Machines/phasein.ogg · SHA-256 c7afab32a48f2bbb29e313eb6634ec69055074e16425c7edb97bf58475ac4ed6
+No file-specific notice supplied. No rights inferred.
+
+Effects/spray2.ogg · SHA-256 17906d2450fa101b50bfb09e81a50cca09b7a6112afee69fe5b25fad14f829b6
+No file-specific notice supplied. No rights inferred.
+
+Magic/disintegrate.ogg · SHA-256 bb9513f7e50ada369d7f9617a2dc773af6d1f3549bb2ed5bb2b0e19ad7c4ccec
+- files: [disintegrate.ogg]
+  copyright: '"disintegrate.ogg" by /tg/station'
+  license: CC-BY-SA-3.0
+  source: https://github.com/tgstation/tgstation/commit/6fde7a49fcd56d6edb844cd31a04ce026065de8b
+https://creativecommons.org/licenses/by-sa/3.0/
