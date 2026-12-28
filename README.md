@@ -1,6 +1,6 @@
 # SS12: Shift Duel
 
-Filament Fly’s public website for the Android game `com.ss12.shiftduel`. The current pages describe the 0.35.0 alpha, build 292. Test access and available services depend on the installed build.
+Filament Fly’s public website for the Android game `com.ss12.shiftduel`. The current pages describe the 0.35.0 alpha, build 293. Test access and available services depend on the installed build.
 
 ## Player information
 

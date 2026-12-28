@@ -1,5 +1,5 @@
 SS12 original audio source credits
-The OGG files below are byte-exact supplied recordings. Browser PCM is a mono22,050Hz derivative; no newly synthesized cue is active. Notices are copied verbatim where supplied; absent file-specific notices do not imply public-domain status.
+Recorded clips are supplied recordings unless marked as derivatives. The four original SS12 effects at the end were generated offline. Missing file-specific notices do not imply public-domain status.
 
 smash — ../audio/smash.ogg
 No file-specific entry in supplied local attribution files; no rights inferred.
@@ -271,13 +271,7 @@ Only punpun_short1.ogg and punpun_short2.ogg are edited excerpts; the original s
 punpun_short1 — ../audio/Audio-Original/Effects/Diseases/monkey1.ogg; source SHA-256 721c99a9bb10bb530ed607b97ec130f66c0dce8f35d5f26dc588d1e1da74c8be; {"startSeconds":0,"durationSeconds":0.72,"fadeInSeconds":0.012,"fadeOutSeconds":0.065}
 punpun_short2 — ../audio/Audio-Original/Effects/Diseases/monkey2.ogg; source SHA-256 cb94845d953ddec118c3ae0c866fb8a29fa2dc9046709a0d65c77b42287492a3; {"startSeconds":0.05,"durationSeconds":0.72,"fadeInSeconds":0.012,"fadeOutSeconds":0.065}
 
-SS12 0.35.0 build 292 · unmodified ability sounds from the supplied Audio-Original collection
-
-Items/Toys/bee.ogg · SHA-256 ab40b411b32552cf7b197b0a1659223e9771b94dc2d79c8e4d8a7f33d3b7a301
-No file-specific notice supplied. No rights inferred.
-
-Effects/plant_rustle.ogg · SHA-256 801d60f2a2e4568f36acd200e3246aa8612dca613ce9dc0a4e90a5396c3ec6a4
-No file-specific notice supplied. No rights inferred.
+SS12 · retained unmodified ability sounds from the supplied Audio-Original collection
 
 Magic/staff_healing.ogg · SHA-256 0e008ab3609d4a96ab5d3863cfd30c17152957ece7f18865a0bfcec45fd30be4
 - files: [ "staff_animation.ogg", "staff_change.ogg", "staff_chaos.ogg", "staff_door.ogg", "staff_healing.ogg" ]
@@ -287,15 +281,25 @@ Magic/staff_healing.ogg · SHA-256 0e008ab3609d4a96ab5d3863cfd30c17152957ece7f18
 
 https://creativecommons.org/licenses/by-sa/3.0/
 
-Machines/phasein.ogg · SHA-256 c7afab32a48f2bbb29e313eb6634ec69055074e16425c7edb97bf58475ac4ed6
-No file-specific notice supplied. No rights inferred.
-
-Effects/spray2.ogg · SHA-256 17906d2450fa101b50bfb09e81a50cca09b7a6112afee69fe5b25fad14f829b6
-No file-specific notice supplied. No rights inferred.
-
 Magic/disintegrate.ogg · SHA-256 bb9513f7e50ada369d7f9617a2dc773af6d1f3549bb2ed5bb2b0e19ad7c4ccec
 - files: [disintegrate.ogg]
   copyright: '"disintegrate.ogg" by /tg/station'
   license: CC-BY-SA-3.0
   source: https://github.com/tgstation/tgstation/commit/6fde7a49fcd56d6edb844cd31a04ce026065de8b
 https://creativecommons.org/licenses/by-sa/3.0/
+
+SS12 original ability effects · C089
+Original offline sound design for SS12 Shift Duel. Created with oscillators, envelopes and filtered noise. No third-party samples were used.
+Source generator in the game project at tools/render-ability-cues-c089.mjs. Mono Ogg Vorbis, 32 kHz.
+
+ss12_bee_flight.ogg · Apiarist bee spawn · two fluttering wing pulses
+SHA-256 1016591ed093d483951741340f06f1b04891b2c25aa1e475bda062ce830b5ec3
+
+ss12_canopy.ogg · Botanist plant spawn · seed crack and overlapping leaf rustles
+SHA-256 eb4897c37451edc960e82a9b029a789f2b4fdc25b6cab239a28624ed95efa8b7
+
+ss12_bifurcate.ogg · Wildlife split · a pressure snap and two diverging resonances
+SHA-256 813388bba7db91dae735d0efb6c74191fd53ac4a4710c7a63ca093072fc43dc8
+
+ss12_mist.ogg · Degradation · atomizer hiss and valve closure
+SHA-256 3df17406a9bbebb64cb648ef22e1485a71d23e4a87608c28280938883600611d
